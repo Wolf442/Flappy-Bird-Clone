@@ -1,0 +1,101 @@
+
+header {
+    display: flex;
+    width: 600px;
+    justify-content: space-between; /* Um na esquerda, outro na direita */
+    align-items: center;            /* Alinha os dois verticalmente no centro */
+    padding: 0 20px;
+}
+
+header div{
+    display: flex;
+    width: 135px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.conteudo [wm-flappy] {
+    display: flex;
+    position: relative;
+    background-color: aqua;
+    border: solid 5px darkgoldenrod;
+    overflow: hidden;
+    width: 800px;
+    height: 500px;
+}
+
+.player{
+    display: inline-table;
+    width: 40px;
+    position: absolute;
+    top: 12rem;
+    left: 47%;
+}
+
+.player img {
+     width: 40px;
+}
+
+.obstaculo{ 
+    position: absolute;
+    width: 100px;
+    height: 1000px;
+    animation: moveObstacle 3s linear infinite;
+    transform: translateY(-350px);
+    right: -110px;
+}
+
+.obstaculo-topo{
+    position: absolute;
+    background: linear-gradient(to right, rgb(4, 255, 0), rgb(3, 113, 1));
+    border: 5px solid rgb(0, 80, 0);
+    width: 100%;
+    height: 42%;
+    top: 0;
+}
+
+.obstaculo-base{
+    position: absolute;
+    background: linear-gradient(to right, rgb(4, 255, 0), rgb(3, 113, 1));
+    border: 5px solid rgb(0, 80, 0);
+    width: 100%;;
+    height: 42%;
+    bottom: 0;
+   
+}
+
+.game-over {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    
+    position: fixed;    
+    top: 31%;            
+    left: 50%;               
+    transform: translate(-50%, -50%); 
+    
+
+    width: 300px;        
+    height: 200px;      
+    
+    
+    background: rgb(183, 94, 0);
+
+    padding: 20px;       
+    border-radius: 10px; 
+    border: 5px solid  darkgoldenrod;
+    z-index: 1000;
+    box-shadow: inset;      
+}
+
+.game-over button {
+    text-align: center;
+    width: 10em;
+    height: 3em;
+    color: azure;
+    background-color: darkgoldenrod; 
+    border-radius: 10px;
+
+}
